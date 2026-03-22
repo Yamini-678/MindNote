@@ -1,0 +1,18 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.loader {
+  margin-top: 1rem;
+  color: #666;
+  font-size: 14px;
+}
+
+
